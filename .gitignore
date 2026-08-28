@@ -1,0 +1,13 @@
+# Dependencies (Sabse zaroori)
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
